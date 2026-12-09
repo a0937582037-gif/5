@@ -1,5 +1,15 @@
 {
-  "users": [],
+  "users": [
+    {
+      "id": "u0b68bbba516a46e6",
+      "name": "小名",
+      "email": "abc@gmail.com",
+      "password": "scrypt:32768:8:1$EDtv5NxT0Mz9Gpp8$bf01d7a80b2bca7c02d5427638238ddf0c472dc40f416f878c3b2a00187f0b8de045a3de0ece2db46bdd2636649a48a393d91d80d843fe54ec023a5aa46a108b",
+      "points": 0,
+      "active": true,
+      "created_at": "2026-12-09T20:28:50"
+    }
+  ],
   "stores": [
     {
       "id": "store-demo-001",
@@ -149,6 +159,16 @@
       "endpoint": "api_store_login",
       "status": 200,
       "created_at": "2026-12-09T14:39:47"
+    },
+    {
+      "id": "au4ce68cb0a7bbd716",
+      "actor": "abc@gmail.com",
+      "role": "member",
+      "method": "POST",
+      "path": "/api/register",
+      "endpoint": "api_register",
+      "status": 200,
+      "created_at": "2026-12-09T20:28:50"
     }
   ]
 }
